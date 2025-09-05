@@ -41,3 +41,5 @@ class Task(Executable):
         print(f"Executing task '{self._name}': {self._description} (Duration: {self._duration_in_units} units)")
         for resource in self._assigned_resources:
             resource.use()
+
+            "New comment"
